@@ -1,6 +1,6 @@
 # Nightbook, live decision log
 
-Last run: 2026-12-04T23:54:07.689188+00:00
+Last run: 2026-12-05T05:57:08.680317+00:00
 
 Paper decisions only, no real orders, no capital, no exchange credentials in this repo.
 
